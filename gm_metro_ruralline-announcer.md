@@ -39,7 +39,7 @@ As Ruralline is old map, station ids have changed between in V3 so in V29 you ha
 * 909 Rockport Central
 
 ## Routes
-Ruralline offers multiple routes in the announcers, The code has been in the way that it only offers routing and players can't change terminal of the full route announcer <> Vice versa.  This might be changed if users request that function.
+Ruralline offers multiple routes in the announcers, The code has been built in the way that it only offers routing and players can't change terminal of the full route announcer <> Vice versa.  This might be changed if users request that function.
 
 **V29 > V3 routes**
 * M52 MS - RL : Full route.
