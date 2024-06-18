@@ -13,6 +13,31 @@ In the 2005, from 1995 announcers only the Full route announcers will be availab
 **Map specify announcer**
 Concord Announcer is from 2017 ish years of the V29, so you can hear this voice only in Ruralline and not in any other maps.
 
+## Station ID's
+As Ruralline is old map, station ids have changed between in V3 so in V29 you had 15x idk's while in V3 you have now 9xx ids.
+
+**V29 Station ID's**
+* 151 Market Street
+* Ravenholm > No ID.
+* 152 Aviation University
+* 153 City Hall
+* 154 White Forest
+* 155 Urban Park
+* 156 Rocklake
+
+**V3 > V4 station id's**
+* 900 Market Street
+* 901 Ravenholm *(Closed in V3 & V4)*
+    * Act's as a Museum stop, might open in V4?.
+* 902 Aviation University
+* 903 Lakeview City Hall
+* 904 White Forest / White Forest East (V4)
+* 905 Urban Park / Urban Park North (V4)
+* 906 Rocklake
+* 907 April Point
+* 908 Saddle Valley Station
+* 909 Rockport Central
+
 ## Routes
 Ruralline offers multiple routes in the announcers, The code has been in the way that it only offers routing and players can't change terminal of the full route announcer <> Vice versa.  This might be changed if users request that function.
 
@@ -21,3 +46,11 @@ Ruralline offers multiple routes in the announcers, The code has been in the way
 * M52A MS - WF : Half Route, travels only from Market Street to White Forest.
 * M52B WF - RL : Half Route, Same as M52A, but is White Forest - Rocklake section.
 * M52C AV - UP : Most of the line but does start/terminate at Aviation University and terminates/starts at Urban Park, meant to be a "Rush-Hour" service.
+
+**V4 Routes**
+* M1 MS - RPCS : Full Route
+* M1A MS - RL : Old full route option
+* M1B RL - RPCS : New Half Route option.
+* M1C AV - RPCS : Day start route from depot /to the depot from RPCS.
+* M1M MS - RL : Museum Route, Uses Concords announcer.
+- Might change as this is not final...
