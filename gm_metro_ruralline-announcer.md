@@ -54,3 +54,14 @@ Ruralline offers multiple routes in the announcers, The code has been built in t
 * M1C AV - RPCS : Day start route from depot /to the depot from RPCS.
 * M1M MS - RL : Museum Route, Uses Concords announcer.
 - Might change as this is not final...
+
+### Training line (V3 - V4)
+Ruralline V3 and V4 offers a training line what is single tracked and can be driven two ways, This line starts next of exit/entry tunnel to depot and travels on 3 stations, These stations do not have passengers and only supports 3 cars.
+The whole line idea is just to provide an isolated training ground so new players don't need to go to traffic on the first run.
+
+##### Training track ID's & Route
+- Depot station + 300
+- Rocklake Passing + 301
+- Rocklake East + 302
+
+T1 : DS - RLE : Full Route with Alt terminal options.
