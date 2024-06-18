@@ -14,7 +14,7 @@ In the 2005, from 1995 announcers only the Full route announcers will be availab
 Concord Announcer is from 2017 ish years of the V29, so you can hear this voice only in Ruralline and not in any other maps.
 
 ## Station ID's
-As Ruralline is old map, station ids have changed between in V3 so in V29 you had 15x idk's while in V3 you have now 9xx ids.
+As Ruralline is old map, station ids have changed between in V3 so in V29 you had 15x id's while in V3 you have now 9xx ids.
 
 **V29 Station ID's**
 * 151 Market Street
