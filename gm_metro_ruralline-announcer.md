@@ -20,4 +20,4 @@ Ruralline offers multiple routes in the announcers, The code has been in the way
 * M52 MS - RL : Full route.
 * M52A MS - WF : Half Route, travels only from Market Street to White Forest.
 * M52B WF - RL : Half Route, Same as M52A, but is White Forest - Rocklake section.
-* M52C AV - UP : Most of the line but does start/terminate at Aviation University and terminates/starts at Urban Park, Meant to be a "Rush-Hour" service.
+* M52C AV - UP : Most of the line but does start/terminate at Aviation University and terminates/starts at Urban Park, meant to be a "Rush-Hour" service.
