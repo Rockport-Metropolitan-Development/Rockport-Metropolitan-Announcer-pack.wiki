@@ -42,18 +42,7 @@ As Ruralline is old map, station ids have changed between in V3 so in V29 you ha
 Ruralline offers multiple routes in the announcers, The code has been built in the way that it only offers routing and players can't change terminal of the full route announcer <> Vice versa.  This might be changed if users request that function.
 
 **V29 > V3 routes**
-* M52 MS - RL : Full route.
-* M52A MS - WF : Half Route, travels only from Market Street to White Forest.
-* M52B WF - RL : Half Route, Same as M52A, but is White Forest - Rocklake section.
-* M52C AV - UP : Most of the line but does start/terminate at Aviation University and terminates/starts at Urban Park, meant to be a "Rush-Hour" service.
-
-**V4 Routes**
-* M1 MS - RPCS : Full Route
-* M1A MS - RL : Old full route option
-* M1B RL - RPCS : New Half Route option.
-* M1C AV - RPCS : Day start route from depot /to the depot from RPCS.
-* M1M MS - RL : Museum Route, Uses Concords announcer.
-- Might change as this is not final...
+* MT-4 Market Street line : Full route with Alt-terminals
 
 ### Training line (V3 - V4)
 Ruralline V3 and V4 offers a training line what is single tracked and can be driven two ways, This line starts next of exit/entry tunnel to depot and travels on 3 stations, These stations do not have passengers and only supports 3 cars.
@@ -65,3 +54,10 @@ The whole line idea is just to provide an isolated training ground so new player
 - Rocklake East + 302
 
 T1 : DS - RLE : Full Route with Alt terminal options.
+
+## Destination Boards
+Announcer pack provides two type of destination boards for the Ruralline.
+**Normal service boards**
+Normal services are marked with White text on blue background colour, RPM uses the same colour.
+**Special services / Alt-routes**
+These destination boards are marked with yellow text on blue background colour, D-Train does not have special destination boards, Only ALT-destinations.
